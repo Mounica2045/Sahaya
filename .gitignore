@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+!frontend/.env.production.example
+
+*.local
+**/node_modules/
+**/target/
+**/dist/
+**/dist-ssr/
+**/logs/
+**/.tsupgrader/
+*.log
+.DS_Store
